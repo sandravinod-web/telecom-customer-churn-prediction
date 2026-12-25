@@ -39,6 +39,6 @@ Predicts which telecom customers are likely to leave, with an interactive Stream
 
 ## How to run
 1. `pip install pandas numpy matplotlib seaborn scikit-learn imbalanced-learn joblib streamlit plotly jupyter`
-2. Put `Telco-Customer-Churn.csv` in this folder.
+2. Download the Telco churn CSV from the Dataset link above, name it `Telco-Customer-Churn.csv` and put it in this folder.
 3. Run all cells in `churn_prediction.ipynb` (this creates `churn_model.pkl`).
 4. `streamlit run app.py`
